@@ -1,0 +1,8 @@
+{
+  "name": "example-game",
+  "type": "optimization",
+  "objective": "maximize",
+  "agent_cmd": "python {agent}/main.py",
+  "build_cmd": "",
+  "time_limit_s": 2.0
+}

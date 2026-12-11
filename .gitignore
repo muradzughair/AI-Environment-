@@ -1,0 +1,5 @@
+__pycache__/
+results/**/outputs/
+results/**/logs/
+tools/*.jar
+.claude/settings.local.json
